@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "notes": "Registry of strategies shown on the dashboard, in display order. Order fixes each strategy's chart color, so append new strategies at the end. A strategy is fetched only when status is \"live\" and repo is set; \"planned\" strategies show their plan, or sample data with ?demo=1.",
+  "default_files": {
+    "ledger": "data/ledger.json",
+    "history": "data/history.json",
+    "portfolio": "data/portfolio.json",
+    "benchmark": "data/benchmark.json",
+    "strategy": "data/strategy.md",
+    "settings": "config/settings.json"
+  },
+  "comparison_benchmark": { "strategy": "stocks", "file": "benchmark", "name": "S&P 500" },
+  "strategies": [
+    {
+      "id": "stocks",
+      "name": "Agent Stock Portfolio",
+      "short": "Stocks",
+      "status": "live",
+      "repo": "DataChart/AgentStockPortfolio",
+      "branch": "main",
+      "asset_label": "Ticker",
+      "unit": "sh",
+      "pitch": "US stocks and ETFs: an index core plus 3 to 5 high-conviction satellites, picked daily by research, analyst and fact-check agents."
+    },
+    {
+      "id": "cs2",
+      "name": "CS2 Case Portfolio",
+      "short": "CS2 Cases",
+      "status": "planned",
+      "repo": null,
+      "branch": "main",
+      "asset_label": "Item",
+      "unit": "qty",
+      "pitch": "Counter-Strike 2 weapon cases bought and held for scarcity once they leave the active drop pool. Valued from marketplace sale prices; Steam's 15% seller fee applies on every sale."
+    },
+    {
+      "id": "pokemon",
+      "name": "Pokémon Card Portfolio",
+      "short": "Pokémon",
+      "status": "planned",
+      "repo": null,
+      "branch": "main",
+      "asset_label": "Product",
+      "unit": "qty",
+      "pitch": "Sealed Pokémon TCG product and graded singles, held for long-term collector demand. Valued from recent sold listings; marketplace fees and shipping apply on every sale."
+    },
+    {
+      "id": "politicians",
+      "name": "Politician & Celebrity Index",
+      "short": "Politicians",
+      "status": "planned",
+      "repo": null,
+      "branch": "main",
+      "asset_label": "Ticker",
+      "unit": "sh",
+      "pitch": "Follows publicly disclosed trades by members of Congress and other public figures, via disclosure filings and ETFs that track them. Disclosures can lag trades by up to 45 days."
+    },
+    {
+      "id": "cramer",
+      "name": "Cramer Picks Portfolio",
+      "short": "Cramer",
+      "status": "planned",
+      "repo": null,
+      "branch": "main",
+      "asset_label": "Ticker",
+      "unit": "sh",
+      "pitch": "Follows Jim Cramer's publicly broadcast stock calls. Strategy details to be decided in its own project."
+    }
+  ]
+}

@@ -1,0 +1,1573 @@
+{
+ "sample": true,
+ "snapshots": [
+  {
+   "date": "2026-10-12",
+   "cash": 1199.6,
+   "holdings_value": 8800.0,
+   "total_value": 9999.6,
+   "return_pct": -0.0,
+   "prices": {
+    "SMPA": {
+     "price": 31.03,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPB": {
+     "price": 44.29,
+     "source": "https://example.com/sample-price",
+     "quantity": 49.6726
+    },
+    "SMPC": {
+     "price": 208.43,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 96.7,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-13",
+   "cash": 1199.6,
+   "holdings_value": 8791.92,
+   "total_value": 9991.52,
+   "return_pct": -0.08,
+   "prices": {
+    "SMPA": {
+     "price": 31.63,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPB": {
+     "price": 43.8,
+     "source": "https://example.com/sample-price",
+     "quantity": 49.6726
+    },
+    "SMPC": {
+     "price": 208.85,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 95.35,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-14",
+   "cash": 1199.6,
+   "holdings_value": 8931.86,
+   "total_value": 10131.46,
+   "return_pct": 1.31,
+   "prices": {
+    "SMPA": {
+     "price": 31.74,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPB": {
+     "price": 44.06,
+     "source": "https://example.com/sample-price",
+     "quantity": 49.6726
+    },
+    "SMPC": {
+     "price": 210.92,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 99.63,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-15",
+   "cash": 1199.6,
+   "holdings_value": 8962.56,
+   "total_value": 10162.16,
+   "return_pct": 1.62,
+   "prices": {
+    "SMPA": {
+     "price": 31.83,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPB": {
+     "price": 43.73,
+     "source": "https://example.com/sample-price",
+     "quantity": 49.6726
+    },
+    "SMPC": {
+     "price": 209.13,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 102.25,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-16",
+   "cash": 1199.6,
+   "holdings_value": 8877.86,
+   "total_value": 10077.46,
+   "return_pct": 0.77,
+   "prices": {
+    "SMPA": {
+     "price": 31.97,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPB": {
+     "price": 43.58,
+     "source": "https://example.com/sample-price",
+     "quantity": 49.6726
+    },
+    "SMPC": {
+     "price": 204.88,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 100.39,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-19",
+   "cash": 1199.6,
+   "holdings_value": 8907.99,
+   "total_value": 10107.59,
+   "return_pct": 1.08,
+   "prices": {
+    "SMPA": {
+     "price": 31.83,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPB": {
+     "price": 43.64,
+     "source": "https://example.com/sample-price",
+     "quantity": 49.6726
+    },
+    "SMPC": {
+     "price": 211.82,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 98.8,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "cash": 1199.6,
+   "holdings_value": 8921.28,
+   "total_value": 10120.88,
+   "return_pct": 1.21,
+   "prices": {
+    "SMPA": {
+     "price": 32.26,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPB": {
+     "price": 43.27,
+     "source": "https://example.com/sample-price",
+     "quantity": 49.6726
+    },
+    "SMPC": {
+     "price": 217.45,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 96.24,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-21",
+   "cash": 1199.6,
+   "holdings_value": 8935.47,
+   "total_value": 10135.07,
+   "return_pct": 1.35,
+   "prices": {
+    "SMPA": {
+     "price": 31.95,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPB": {
+     "price": 42.94,
+     "source": "https://example.com/sample-price",
+     "quantity": 49.6726
+    },
+    "SMPC": {
+     "price": 219.39,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 97.65,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "cash": 1199.6,
+   "holdings_value": 9031.92,
+   "total_value": 10231.52,
+   "return_pct": 2.32,
+   "prices": {
+    "SMPA": {
+     "price": 32.48,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPB": {
+     "price": 43.19,
+     "source": "https://example.com/sample-price",
+     "quantity": 49.6726
+    },
+    "SMPC": {
+     "price": 218.64,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 100.04,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-23",
+   "cash": 1199.6,
+   "holdings_value": 9046.59,
+   "total_value": 10246.19,
+   "return_pct": 2.46,
+   "prices": {
+    "SMPA": {
+     "price": 32.76,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPB": {
+     "price": 43.2,
+     "source": "https://example.com/sample-price",
+     "quantity": 49.6726
+    },
+    "SMPC": {
+     "price": 216.55,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 100.76,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-26",
+   "cash": 169.16,
+   "holdings_value": 10120.42,
+   "total_value": 10289.58,
+   "return_pct": 2.9,
+   "prices": {
+    "SMPA": {
+     "price": 32.38,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 214.59,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 103.11,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    },
+    "SMPE": {
+     "price": 146.76,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-27",
+   "cash": 169.16,
+   "holdings_value": 10089.2,
+   "total_value": 10258.36,
+   "return_pct": 2.58,
+   "prices": {
+    "SMPA": {
+     "price": 32.66,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 215.27,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 100.29,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    },
+    "SMPE": {
+     "price": 147.03,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "cash": 169.16,
+   "holdings_value": 10290.15,
+   "total_value": 10459.31,
+   "return_pct": 4.59,
+   "prices": {
+    "SMPA": {
+     "price": 32.87,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 221.21,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 101.14,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    },
+    "SMPE": {
+     "price": 151.78,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-29",
+   "cash": 169.16,
+   "holdings_value": 10417.64,
+   "total_value": 10586.8,
+   "return_pct": 5.87,
+   "prices": {
+    "SMPA": {
+     "price": 32.79,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 224.66,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 101.35,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    },
+    "SMPE": {
+     "price": 155.98,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "cash": 169.16,
+   "holdings_value": 10241.91,
+   "total_value": 10411.07,
+   "return_pct": 4.11,
+   "prices": {
+    "SMPA": {
+     "price": 32.01,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 219.41,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 98.8,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    },
+    "SMPE": {
+     "price": 155.66,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-02",
+   "cash": 169.16,
+   "holdings_value": 10230.28,
+   "total_value": 10399.44,
+   "return_pct": 3.99,
+   "prices": {
+    "SMPA": {
+     "price": 31.84,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 212.16,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 102.24,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    },
+    "SMPE": {
+     "price": 155.6,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "cash": 169.16,
+   "holdings_value": 10210.4,
+   "total_value": 10379.56,
+   "return_pct": 3.8,
+   "prices": {
+    "SMPA": {
+     "price": 32.08,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 213.09,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 100.36,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    },
+    "SMPE": {
+     "price": 155.42,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "cash": 169.16,
+   "holdings_value": 10295.09,
+   "total_value": 10464.25,
+   "return_pct": 4.64,
+   "prices": {
+    "SMPA": {
+     "price": 32.5,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 213.61,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 101.06,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    },
+    "SMPE": {
+     "price": 156.95,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "cash": 169.16,
+   "holdings_value": 10354.64,
+   "total_value": 10523.8,
+   "return_pct": 5.24,
+   "prices": {
+    "SMPA": {
+     "price": 32.42,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 218.1,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 101.68,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    },
+    "SMPE": {
+     "price": 157.12,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-06",
+   "cash": 169.16,
+   "holdings_value": 10407.29,
+   "total_value": 10576.45,
+   "return_pct": 5.76,
+   "prices": {
+    "SMPA": {
+     "price": 32.79,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 218.88,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPD": {
+     "price": 99.63,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.7508
+    },
+    "SMPE": {
+     "price": 160.08,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "cash": 122.36,
+   "holdings_value": 10515.73,
+   "total_value": 10638.09,
+   "return_pct": 6.38,
+   "prices": {
+    "SMPA": {
+     "price": 32.83,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 223.06,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 160.24,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPB": {
+     "price": 45.08,
+     "source": "https://example.com/sample-price",
+     "quantity": 51.5671
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-10",
+   "cash": 122.36,
+   "holdings_value": 10540.99,
+   "total_value": 10663.35,
+   "return_pct": 6.63,
+   "prices": {
+    "SMPA": {
+     "price": 33.07,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 226.26,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 160.44,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPB": {
+     "price": 44.5,
+     "source": "https://example.com/sample-price",
+     "quantity": 51.5671
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-11",
+   "cash": 122.36,
+   "holdings_value": 10688.68,
+   "total_value": 10811.04,
+   "return_pct": 8.11,
+   "prices": {
+    "SMPA": {
+     "price": 33.19,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 227.27,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 163.53,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPB": {
+     "price": 45.68,
+     "source": "https://example.com/sample-price",
+     "quantity": 51.5671
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "cash": 122.36,
+   "holdings_value": 10797.53,
+   "total_value": 10919.89,
+   "return_pct": 9.2,
+   "prices": {
+    "SMPA": {
+     "price": 33.61,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 232.3,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 164.74,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPB": {
+     "price": 45.67,
+     "source": "https://example.com/sample-price",
+     "quantity": 51.5671
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-13",
+   "cash": 122.36,
+   "holdings_value": 10920.1,
+   "total_value": 11042.46,
+   "return_pct": 10.42,
+   "prices": {
+    "SMPA": {
+     "price": 33.45,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 234.55,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 169.7,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPB": {
+     "price": 45.7,
+     "source": "https://example.com/sample-price",
+     "quantity": 51.5671
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "cash": 122.36,
+   "holdings_value": 10993.02,
+   "total_value": 11115.38,
+   "return_pct": 11.15,
+   "prices": {
+    "SMPA": {
+     "price": 33.17,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 236.59,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 171.14,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPB": {
+     "price": 46.47,
+     "source": "https://example.com/sample-price",
+     "quantity": 51.5671
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "cash": 122.36,
+   "holdings_value": 10947.65,
+   "total_value": 11070.01,
+   "return_pct": 10.7,
+   "prices": {
+    "SMPA": {
+     "price": 32.85,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 235.67,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 172.29,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPB": {
+     "price": 45.73,
+     "source": "https://example.com/sample-price",
+     "quantity": 51.5671
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "cash": 122.36,
+   "holdings_value": 11029.75,
+   "total_value": 11152.11,
+   "return_pct": 11.52,
+   "prices": {
+    "SMPA": {
+     "price": 33.86,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 235.23,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 173.57,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPB": {
+     "price": 45.48,
+     "source": "https://example.com/sample-price",
+     "quantity": 51.5671
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "cash": 122.36,
+   "holdings_value": 11043.12,
+   "total_value": 11165.48,
+   "return_pct": 11.65,
+   "prices": {
+    "SMPA": {
+     "price": 34.47,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 237.8,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 171.32,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPB": {
+     "price": 45.33,
+     "source": "https://example.com/sample-price",
+     "quantity": 51.5671
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "cash": 122.36,
+   "holdings_value": 10988.45,
+   "total_value": 11110.81,
+   "return_pct": 11.11,
+   "prices": {
+    "SMPA": {
+     "price": 34.47,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 238.06,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 171.83,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPB": {
+     "price": 44.0,
+     "source": "https://example.com/sample-price",
+     "quantity": 51.5671
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "cash": 119.1,
+   "holdings_value": 11081.98,
+   "total_value": 11201.08,
+   "return_pct": 12.01,
+   "prices": {
+    "SMPA": {
+     "price": 34.63,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 241.0,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 174.45,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPD": {
+     "price": 101.71,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.2469
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "cash": 119.1,
+   "holdings_value": 11130.46,
+   "total_value": 11249.56,
+   "return_pct": 12.5,
+   "prices": {
+    "SMPA": {
+     "price": 34.86,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 239.35,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 178.32,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPD": {
+     "price": 100.13,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.2469
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "cash": 119.1,
+   "holdings_value": 11054.51,
+   "total_value": 11173.61,
+   "return_pct": 11.74,
+   "prices": {
+    "SMPA": {
+     "price": 34.37,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 240.67,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 175.7,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPD": {
+     "price": 100.23,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.2469
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "cash": 119.1,
+   "holdings_value": 11156.61,
+   "total_value": 11275.71,
+   "return_pct": 12.76,
+   "prices": {
+    "SMPA": {
+     "price": 34.77,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 243.5,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 176.2,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPD": {
+     "price": 101.71,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.2469
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "cash": 119.1,
+   "holdings_value": 11153.14,
+   "total_value": 11272.24,
+   "return_pct": 12.72,
+   "prices": {
+    "SMPA": {
+     "price": 35.58,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 244.56,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 173.66,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPD": {
+     "price": 100.97,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.2469
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "cash": 119.1,
+   "holdings_value": 11249.94,
+   "total_value": 11369.04,
+   "return_pct": 13.69,
+   "prices": {
+    "SMPA": {
+     "price": 35.69,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 245.28,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 175.0,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPD": {
+     "price": 103.31,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.2469
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "cash": 119.1,
+   "holdings_value": 11183.28,
+   "total_value": 11302.38,
+   "return_pct": 13.02,
+   "prices": {
+    "SMPA": {
+     "price": 36.16,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 249.45,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 170.06,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPD": {
+     "price": 101.7,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.2469
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "cash": 119.1,
+   "holdings_value": 11158.21,
+   "total_value": 11277.31,
+   "return_pct": 12.77,
+   "prices": {
+    "SMPA": {
+     "price": 36.21,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 251.83,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 168.51,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPD": {
+     "price": 100.81,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.2469
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "cash": 119.1,
+   "holdings_value": 11258.32,
+   "total_value": 11377.42,
+   "return_pct": 13.77,
+   "prices": {
+    "SMPA": {
+     "price": 35.54,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 256.61,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 169.31,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPD": {
+     "price": 104.39,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.2469
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "cash": 119.1,
+   "holdings_value": 11108.56,
+   "total_value": 11227.66,
+   "return_pct": 12.28,
+   "prices": {
+    "SMPA": {
+     "price": 35.18,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 247.16,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 169.36,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPD": {
+     "price": 103.24,
+     "source": "https://example.com/sample-price",
+     "quantity": 22.2469
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "cash": 121.12,
+   "holdings_value": 11007.35,
+   "total_value": 11128.47,
+   "return_pct": 11.28,
+   "prices": {
+    "SMPA": {
+     "price": 35.0,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 240.33,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 168.41,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPF": {
+     "price": 53.11,
+     "source": "https://example.com/sample-price",
+     "quantity": 43.3293
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "cash": 121.12,
+   "holdings_value": 11041.78,
+   "total_value": 11162.9,
+   "return_pct": 11.63,
+   "prices": {
+    "SMPA": {
+     "price": 35.04,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 235.93,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 172.29,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPF": {
+     "price": 52.95,
+     "source": "https://example.com/sample-price",
+     "quantity": 43.3293
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "cash": 121.12,
+   "holdings_value": 10883.81,
+   "total_value": 11004.93,
+   "return_pct": 10.05,
+   "prices": {
+    "SMPA": {
+     "price": 34.81,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 232.49,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 166.47,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPF": {
+     "price": 53.46,
+     "source": "https://example.com/sample-price",
+     "quantity": 43.3293
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "cash": 121.12,
+   "holdings_value": 10862.77,
+   "total_value": 10983.89,
+   "return_pct": 9.84,
+   "prices": {
+    "SMPA": {
+     "price": 34.54,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 234.0,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 165.22,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPF": {
+     "price": 53.68,
+     "source": "https://example.com/sample-price",
+     "quantity": 43.3293
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "cash": 121.12,
+   "holdings_value": 10901.27,
+   "total_value": 11022.39,
+   "return_pct": 10.22,
+   "prices": {
+    "SMPA": {
+     "price": 34.61,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 233.0,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 166.62,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPF": {
+     "price": 53.99,
+     "source": "https://example.com/sample-price",
+     "quantity": 43.3293
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "cash": 121.12,
+   "holdings_value": 10877.88,
+   "total_value": 10999.0,
+   "return_pct": 9.99,
+   "prices": {
+    "SMPA": {
+     "price": 34.73,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 236.49,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 164.53,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPF": {
+     "price": 53.46,
+     "source": "https://example.com/sample-price",
+     "quantity": 43.3293
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "cash": 121.12,
+   "holdings_value": 10890.41,
+   "total_value": 11011.53,
+   "return_pct": 10.12,
+   "prices": {
+    "SMPA": {
+     "price": 34.61,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 228.51,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 166.29,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPF": {
+     "price": 55.0,
+     "source": "https://example.com/sample-price",
+     "quantity": 43.3293
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "cash": 121.12,
+   "holdings_value": 10966.06,
+   "total_value": 11087.18,
+   "return_pct": 10.87,
+   "prices": {
+    "SMPA": {
+     "price": 34.47,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 229.51,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 171.16,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPF": {
+     "price": 54.27,
+     "source": "https://example.com/sample-price",
+     "quantity": 43.3293
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "cash": 121.12,
+   "holdings_value": 10921.97,
+   "total_value": 11043.09,
+   "return_pct": 10.43,
+   "prices": {
+    "SMPA": {
+     "price": 34.73,
+     "source": "https://example.com/sample-price",
+     "quantity": 70.8991
+    },
+    "SMPC": {
+     "price": 232.02,
+     "source": "https://example.com/sample-price",
+     "quantity": 10.5551
+    },
+    "SMPE": {
+     "price": 168.52,
+     "source": "https://example.com/sample-price",
+     "quantity": 21.8987
+    },
+    "SMPF": {
+     "price": 53.55,
+     "source": "https://example.com/sample-price",
+     "quantity": 43.3293
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  }
+ ]
+}

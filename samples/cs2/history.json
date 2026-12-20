@@ -1,0 +1,2181 @@
+{
+ "sample": true,
+ "snapshots": [
+  {
+   "date": "2026-10-12",
+   "cash": 1203.5,
+   "holdings_value": 8796.5,
+   "total_value": 10000.0,
+   "return_pct": 0.0,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.67,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 1.82,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 4.14,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case D": {
+     "price": 0.39,
+     "source": "https://example.com/sample-price",
+     "quantity": 5641
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-13",
+   "cash": 1203.5,
+   "holdings_value": 8582.26,
+   "total_value": 9785.76,
+   "return_pct": -2.14,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.67,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 1.78,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 4.04,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case D": {
+     "price": 0.37,
+     "source": "https://example.com/sample-price",
+     "quantity": 5641
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-14",
+   "cash": 1203.5,
+   "holdings_value": 8187.83,
+   "total_value": 9391.33,
+   "return_pct": -6.09,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.65,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 1.81,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.99,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case D": {
+     "price": 0.31,
+     "source": "https://example.com/sample-price",
+     "quantity": 5641
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-15",
+   "cash": 1203.5,
+   "holdings_value": 8201.28,
+   "total_value": 9404.78,
+   "return_pct": -5.95,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.63,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 1.82,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 4.01,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case D": {
+     "price": 0.32,
+     "source": "https://example.com/sample-price",
+     "quantity": 5641
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-16",
+   "cash": 1203.5,
+   "holdings_value": 8147.79,
+   "total_value": 9351.29,
+   "return_pct": -6.49,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.6,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 1.91,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.89,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case D": {
+     "price": 0.32,
+     "source": "https://example.com/sample-price",
+     "quantity": 5641
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-17",
+   "cash": 1203.5,
+   "holdings_value": 7941.77,
+   "total_value": 9145.27,
+   "return_pct": -8.55,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.6,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 1.94,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.54,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case D": {
+     "price": 0.31,
+     "source": "https://example.com/sample-price",
+     "quantity": 5641
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-18",
+   "cash": 1203.5,
+   "holdings_value": 7793.24,
+   "total_value": 8996.74,
+   "return_pct": -10.03,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.63,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 1.88,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.53,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case D": {
+     "price": 0.28,
+     "source": "https://example.com/sample-price",
+     "quantity": 5641
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-19",
+   "cash": 1203.5,
+   "holdings_value": 7878.34,
+   "total_value": 9081.84,
+   "return_pct": -9.18,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.6,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.01,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.58,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case D": {
+     "price": 0.28,
+     "source": "https://example.com/sample-price",
+     "quantity": 5641
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "cash": 1203.5,
+   "holdings_value": 7697.81,
+   "total_value": 8901.31,
+   "return_pct": -10.99,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.57,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.03,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.38,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case D": {
+     "price": 0.28,
+     "source": "https://example.com/sample-price",
+     "quantity": 5641
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-21",
+   "cash": 1203.5,
+   "holdings_value": 7795.43,
+   "total_value": 8998.93,
+   "return_pct": -10.01,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.55,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.13,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.46,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case D": {
+     "price": 0.28,
+     "source": "https://example.com/sample-price",
+     "quantity": 5641
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "cash": 1203.5,
+   "holdings_value": 7777.9,
+   "total_value": 8981.4,
+   "return_pct": -10.19,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.55,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.06,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.48,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case D": {
+     "price": 0.29,
+     "source": "https://example.com/sample-price",
+     "quantity": 5641
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-23",
+   "cash": 1203.5,
+   "holdings_value": 7818.43,
+   "total_value": 9021.93,
+   "return_pct": -9.78,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.56,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.04,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.54,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case D": {
+     "price": 0.29,
+     "source": "https://example.com/sample-price",
+     "quantity": 5641
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "cash": 1203.5,
+   "holdings_value": 7608.09,
+   "total_value": 8811.59,
+   "return_pct": -11.88,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.54,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.04,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.48,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case D": {
+     "price": 0.27,
+     "source": "https://example.com/sample-price",
+     "quantity": 5641
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-25",
+   "cash": 1203.5,
+   "holdings_value": 7466.15,
+   "total_value": 8669.65,
+   "return_pct": -13.3,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.5,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.04,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.46,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case D": {
+     "price": 0.27,
+     "source": "https://example.com/sample-price",
+     "quantity": 5641
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-26",
+   "cash": 124.96,
+   "holdings_value": 8324.9,
+   "total_value": 8449.86,
+   "return_pct": -15.5,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.51,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.02,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.46,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 1.95,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-27",
+   "cash": 124.96,
+   "holdings_value": 8513.88,
+   "total_value": 8638.84,
+   "return_pct": -13.61,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.52,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.15,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.55,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 1.91,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "cash": 124.96,
+   "holdings_value": 8659.06,
+   "total_value": 8784.02,
+   "return_pct": -12.16,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.53,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.28,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.42,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 1.93,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-29",
+   "cash": 124.96,
+   "holdings_value": 8970.84,
+   "total_value": 9095.8,
+   "return_pct": -9.04,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.55,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.37,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.61,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 1.96,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "cash": 124.96,
+   "holdings_value": 9177.63,
+   "total_value": 9302.59,
+   "return_pct": -6.97,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.56,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.39,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.64,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.07,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "cash": 124.96,
+   "holdings_value": 9252.77,
+   "total_value": 9377.73,
+   "return_pct": -6.22,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.56,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.4,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.69,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.1,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "cash": 124.96,
+   "holdings_value": 9164.06,
+   "total_value": 9289.02,
+   "return_pct": -7.11,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.54,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.33,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.76,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.12,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-02",
+   "cash": 124.96,
+   "holdings_value": 8990.68,
+   "total_value": 9115.64,
+   "return_pct": -8.84,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.54,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.22,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.89,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.03,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "cash": 124.96,
+   "holdings_value": 9021.71,
+   "total_value": 9146.67,
+   "return_pct": -8.53,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.53,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.23,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.85,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.09,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "cash": 124.96,
+   "holdings_value": 8987.9,
+   "total_value": 9112.86,
+   "return_pct": -8.87,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.54,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.21,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.77,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.09,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "cash": 124.96,
+   "holdings_value": 9028.65,
+   "total_value": 9153.61,
+   "return_pct": -8.46,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.56,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.2,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.7,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.11,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-06",
+   "cash": 124.96,
+   "holdings_value": 9181.94,
+   "total_value": 9306.9,
+   "return_pct": -6.93,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.56,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.23,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.76,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.18,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-07",
+   "cash": 124.96,
+   "holdings_value": 9276.09,
+   "total_value": 9401.05,
+   "return_pct": -5.99,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.51,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.22,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 4.04,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.28,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-08",
+   "cash": 124.96,
+   "holdings_value": 9242.76,
+   "total_value": 9367.72,
+   "return_pct": -6.32,
+   "prices": {
+    "Sample Case A": {
+     "price": 0.51,
+     "source": "https://example.com/sample-price",
+     "quantity": 3283
+    },
+    "Sample Case B": {
+     "price": 2.31,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.91,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.22,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "cash": 75.37,
+   "holdings_value": 9098.23,
+   "total_value": 9173.6,
+   "return_pct": -8.26,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.36,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.94,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.25,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 14.76,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-10",
+   "cash": 75.37,
+   "holdings_value": 9158.72,
+   "total_value": 9234.09,
+   "return_pct": -7.66,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.31,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 4.0,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.32,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 14.8,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-11",
+   "cash": 75.37,
+   "holdings_value": 9392.85,
+   "total_value": 9468.22,
+   "return_pct": -5.32,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.31,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.95,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.52,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 14.98,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "cash": 75.37,
+   "holdings_value": 9291.39,
+   "total_value": 9366.76,
+   "return_pct": -6.33,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.29,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.84,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.51,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 14.91,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-13",
+   "cash": 75.37,
+   "holdings_value": 9269.8,
+   "total_value": 9345.17,
+   "return_pct": -6.55,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.33,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.87,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.43,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.03,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-14",
+   "cash": 75.37,
+   "holdings_value": 9255.62,
+   "total_value": 9330.99,
+   "return_pct": -6.69,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.32,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.81,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.43,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.34,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-15",
+   "cash": 75.37,
+   "holdings_value": 9184.75,
+   "total_value": 9260.12,
+   "return_pct": -7.4,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.33,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.88,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.31,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.61,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "cash": 75.37,
+   "holdings_value": 9331.81,
+   "total_value": 9407.18,
+   "return_pct": -5.93,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.35,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.79,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.44,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.74,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "cash": 75.37,
+   "holdings_value": 9432.8,
+   "total_value": 9508.17,
+   "return_pct": -4.92,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.38,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.64,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.52,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 16.23,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "cash": 75.37,
+   "holdings_value": 9392.39,
+   "total_value": 9467.76,
+   "return_pct": -5.32,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.47,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.56,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.43,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 16.26,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "cash": 75.37,
+   "holdings_value": 9247.49,
+   "total_value": 9322.86,
+   "return_pct": -6.77,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.5,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.72,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.25,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.77,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "cash": 75.37,
+   "holdings_value": 9062.08,
+   "total_value": 9137.45,
+   "return_pct": -8.63,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.49,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.63,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.15,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.73,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "cash": 75.37,
+   "holdings_value": 9118.72,
+   "total_value": 9194.09,
+   "return_pct": -8.06,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.56,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.66,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.14,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.4,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "cash": 75.37,
+   "holdings_value": 9224.54,
+   "total_value": 9299.91,
+   "return_pct": -7.0,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.52,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case C": {
+     "price": 3.82,
+     "source": "https://example.com/sample-price",
+     "quantity": 531
+    },
+    "Sample Case F": {
+     "price": 2.2,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.36,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "cash": 87.37,
+   "holdings_value": 8837.31,
+   "total_value": 8924.68,
+   "return_pct": -10.75,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.53,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.15,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.74,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case A": {
+     "price": 0.54,
+     "source": "https://example.com/sample-price",
+     "quantity": 3062
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "cash": 87.37,
+   "holdings_value": 8962.25,
+   "total_value": 9049.62,
+   "return_pct": -9.5,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.51,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.23,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.96,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case A": {
+     "price": 0.55,
+     "source": "https://example.com/sample-price",
+     "quantity": 3062
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "cash": 87.37,
+   "holdings_value": 8972.84,
+   "total_value": 9060.21,
+   "return_pct": -9.4,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.53,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.2,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.88,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case A": {
+     "price": 0.56,
+     "source": "https://example.com/sample-price",
+     "quantity": 3062
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "cash": 87.37,
+   "holdings_value": 9062.41,
+   "total_value": 9149.78,
+   "return_pct": -8.5,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.58,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.25,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.55,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case A": {
+     "price": 0.56,
+     "source": "https://example.com/sample-price",
+     "quantity": 3062
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "cash": 87.37,
+   "holdings_value": 9325.08,
+   "total_value": 9412.45,
+   "return_pct": -5.88,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.65,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.32,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.88,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case A": {
+     "price": 0.58,
+     "source": "https://example.com/sample-price",
+     "quantity": 3062
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "cash": 87.37,
+   "holdings_value": 9148.43,
+   "total_value": 9235.8,
+   "return_pct": -7.64,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.6,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.23,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.81,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case A": {
+     "price": 0.58,
+     "source": "https://example.com/sample-price",
+     "quantity": 3062
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "cash": 87.37,
+   "holdings_value": 9259.83,
+   "total_value": 9347.2,
+   "return_pct": -6.53,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.6,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.25,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.76,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case A": {
+     "price": 0.61,
+     "source": "https://example.com/sample-price",
+     "quantity": 3062
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "cash": 87.37,
+   "holdings_value": 9042.62,
+   "total_value": 9129.99,
+   "return_pct": -8.7,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.51,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.26,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.46,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case A": {
+     "price": 0.58,
+     "source": "https://example.com/sample-price",
+     "quantity": 3062
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "cash": 87.37,
+   "holdings_value": 8835.35,
+   "total_value": 8922.72,
+   "return_pct": -10.77,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.35,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.25,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.76,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case A": {
+     "price": 0.57,
+     "source": "https://example.com/sample-price",
+     "quantity": 3062
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "cash": 87.37,
+   "holdings_value": 8881.4,
+   "total_value": 8968.77,
+   "return_pct": -10.31,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.25,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.38,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.85,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case A": {
+     "price": 0.57,
+     "source": "https://example.com/sample-price",
+     "quantity": 3062
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "cash": 87.37,
+   "holdings_value": 8953.46,
+   "total_value": 9040.83,
+   "return_pct": -9.59,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.31,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.4,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 16.23,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case A": {
+     "price": 0.55,
+     "source": "https://example.com/sample-price",
+     "quantity": 3062
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "cash": 87.37,
+   "holdings_value": 8866.07,
+   "total_value": 8953.44,
+   "return_pct": -10.47,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.17,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.43,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 17.02,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case A": {
+     "price": 0.54,
+     "source": "https://example.com/sample-price",
+     "quantity": 3062
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "cash": 87.37,
+   "holdings_value": 8954.18,
+   "total_value": 9041.55,
+   "return_pct": -9.58,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.09,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.54,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 17.55,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case A": {
+     "price": 0.54,
+     "source": "https://example.com/sample-price",
+     "quantity": 3062
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "cash": 87.37,
+   "holdings_value": 9149.88,
+   "total_value": 9237.25,
+   "return_pct": -7.63,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.05,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.72,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 17.81,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case A": {
+     "price": 0.54,
+     "source": "https://example.com/sample-price",
+     "quantity": 3062
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "cash": 77.28,
+   "holdings_value": 8967.24,
+   "total_value": 9044.52,
+   "return_pct": -9.55,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.12,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.68,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 17.47,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case D": {
+     "price": 0.24,
+     "source": "https://example.com/sample-price",
+     "quantity": 6115
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "cash": 77.28,
+   "holdings_value": 9135.59,
+   "total_value": 9212.87,
+   "return_pct": -7.87,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.28,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.71,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 16.83,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case D": {
+     "price": 0.24,
+     "source": "https://example.com/sample-price",
+     "quantity": 6115
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "cash": 77.28,
+   "holdings_value": 9174.82,
+   "total_value": 9252.1,
+   "return_pct": -7.48,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.19,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.79,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 16.72,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case D": {
+     "price": 0.25,
+     "source": "https://example.com/sample-price",
+     "quantity": 6115
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "cash": 77.28,
+   "holdings_value": 9482.78,
+   "total_value": 9560.06,
+   "return_pct": -4.4,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.2,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.96,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 17.01,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case D": {
+     "price": 0.26,
+     "source": "https://example.com/sample-price",
+     "quantity": 6115
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "cash": 77.28,
+   "holdings_value": 9252.76,
+   "total_value": 9330.04,
+   "return_pct": -6.7,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.14,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.92,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 17.15,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case D": {
+     "price": 0.24,
+     "source": "https://example.com/sample-price",
+     "quantity": 6115
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "cash": 77.28,
+   "holdings_value": 9381.66,
+   "total_value": 9458.94,
+   "return_pct": -5.41,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.19,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.94,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 17.61,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case D": {
+     "price": 0.24,
+     "source": "https://example.com/sample-price",
+     "quantity": 6115
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "cash": 77.28,
+   "holdings_value": 9429.75,
+   "total_value": 9507.03,
+   "return_pct": -4.93,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.19,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 3.03,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 16.97,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case D": {
+     "price": 0.24,
+     "source": "https://example.com/sample-price",
+     "quantity": 6115
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "cash": 77.28,
+   "holdings_value": 9540.7,
+   "total_value": 9617.98,
+   "return_pct": -3.82,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.28,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 3.02,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 17.12,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case D": {
+     "price": 0.24,
+     "source": "https://example.com/sample-price",
+     "quantity": 6115
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "cash": 77.28,
+   "holdings_value": 9293.3,
+   "total_value": 9370.58,
+   "return_pct": -6.29,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.23,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.93,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 16.95,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case D": {
+     "price": 0.23,
+     "source": "https://example.com/sample-price",
+     "quantity": 6115
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "cash": 77.28,
+   "holdings_value": 9098.83,
+   "total_value": 9176.11,
+   "return_pct": -8.24,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.21,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.89,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 16.32,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case D": {
+     "price": 0.22,
+     "source": "https://example.com/sample-price",
+     "quantity": 6115
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "cash": 77.28,
+   "holdings_value": 9080.65,
+   "total_value": 9157.93,
+   "return_pct": -8.42,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.13,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 2.92,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 16.12,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case D": {
+     "price": 0.23,
+     "source": "https://example.com/sample-price",
+     "quantity": 6115
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "cash": 77.28,
+   "holdings_value": 9425.41,
+   "total_value": 9502.69,
+   "return_pct": -4.97,
+   "prices": {
+    "Sample Case B": {
+     "price": 2.29,
+     "source": "https://example.com/sample-price",
+     "quantity": 1208
+    },
+    "Sample Case F": {
+     "price": 3.01,
+     "source": "https://example.com/sample-price",
+     "quantity": 1217
+    },
+    "Sample Case E": {
+     "price": 15.92,
+     "source": "https://example.com/sample-price",
+     "quantity": 96
+    },
+    "Sample Case D": {
+     "price": 0.24,
+     "source": "https://example.com/sample-price",
+     "quantity": 6115
+    }
+   },
+   "fact_check": {
+    "status": "sample"
+   }
+  }
+ ]
+}
